@@ -2,15 +2,20 @@
 \usepackage[english]{babel}
 \usepackage[utf8]{inputenc}
 \usepackage{graphicx}
+\usepackage{tabularx}
+\usepackage{float}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true, linkcolor=black, citecolor=blue, urlcolor=blue}
 
-\title{Gamification in Education}
+\title{The Ten Walls\\[0.3em] \large How researchers study gamification in educational technology, told as a dream}
 \author{Hassan Qadeer}
 \date{\today}
 
 \begin{document}
 \maketitle
 
-\section{Introduction}
+\section{Introduction: The Battle of the Gamers}
+
 \begin{quote}
     \itshape
     Once, we learned for knowledge.
@@ -28,167 +33,223 @@
 
 \begin{center}
 \includegraphics[width=0.4\textwidth]{jumanji_poster}
+
+\footnotesize Jumanji (1995) \cite{tvtropesjumanji}
 \end{center}
 
-Gamification has become prevalent in the educational space as an engagement strategy and to incentivize learners. Points, badges and levels are just some examples of the gamified concepts used to encourage and motivate students. Ester, however, has never been a fan of gamification.
-Having worked both in school and as a private tutor, Ester has witnessed first hand how gamification can deeply impact the learning experience. Her father is a teacher and often speaks of different methodologies used to engage students.
+Gamification is now very common in education. Schools and companies use points, badges and levels to get learners interested and motivated. Ester has never liked it. She has worked in a school and as a private tutor, and she has seen how gamification changes the way people learn. Her father is a teacher, and he often talks about ways to keep students interested. Today she is a consultant who builds Salesforce solutions. She likes to learn on her own, and she does not like being told how to study, rather she enjoys learning about the curriculum at her own pace. When her employer told her to get the Salesforce Administrator certification, she took the pressure seriously and worked very hard. She spent more time than she was allowed to in her contract to learn as much as possible. But the points and badges on the training platform never motivated her the way they were meant to, and she did not learn as fast as her colleagues. Salesforce has its own platform, Trailhead, which works the same way, with quizzes, points, badges and ranks, and it has more than six million learners \cite{salesforcetrailhead}. For Ester, it made a subject she really cared about feel fake.
 
-Today, Ester works as a consultant for a company that develops Salesforce CRM solutions. She has always been a self-learner, kind and patient with others, but stubborn about being told how to study. When her employer began forcing her to acquire the Salesforce Administrator certification, she took the pressure seriously and worked hard, but the badges and points built into the learning platform never motivated her in the intended way. If anything, it made a subject she held in high regard feel like an elaborate farce. Gamification is therefore no longer confined to games, but rather is a part of education, personal growth and learning. But does gamification actually improve learning, or rather just make education more engaging?
-Reviewing the field reveals that gamification does have cognitive, as well as emotional and behavioural positive overall effects, but that the quality of gamification as well as the particular game elements used is of equal importance \cite{rabah2018}.
+One fateful night she watches the Trailhead leaderboard update on her laptop, a leaderboard that her company had made to encourage workers to work harder. Her name is near the bottom, and no matter how well she tries to answer, she gets the same percentage on the quizzes. When her mother calls up to ask how she is, Ester says she is fine, when she in fact is not. Near midnight she falls asleep with her head on her arm. She wakes up in a stadium she has never seen. She knows she is dreaming, but the dream seems way too real, her intuition tells her that the dream will not let her go until she has earned her way out of it.
 
-\section{The Battle of the Gamers}
-Ester is sitting at home, the room lit only by the pale glow of her laptop screen. 
-On the desk beside her, a can of soda has gone flat, forgotten somewhere between the third and fourth round. 
-The notification sound plays again, a short bright chime, the same chime that plays every time someone's name moves. 
-She has learned to tell the difference between the chime that means someone climbed and the one that means someone fell, though the sound itself never changes, only her stomach does. 
-On the screen, a leaderboard refreshes itself in real time. Names rearrange, numbers tick upward in green, small animated stars burst beside whoever sits at the top. 
-Her own name sits near the bottom, grey against all that shine, and no matter how quickly she answers, no matter how many rounds she plays, it barely moves.
-Downstairs, her mother calls up to ask how she is doing, and Ester calls back down that she is doing great, her voice coming out brighter and steadier than she actually feels, the lie smoother than she expected it to be. Her palms are damp against the trackpad.
-Her jaw aches from smiling at a screen no one else can see. Every few minutes a new round begins, and the timer counts down in the corner, red numbers shrinking second by second, and her hand hovers over the keys, already bracing for the small drop her name will take before the numbers even land.
+Astro, which is the mascot of the Salesforce platform, waits in the middle of the field. It sounds friendly, like customer service. Behind Astro is an enormous wall of glass. ``Hi Ester! Welcome to the stadium! If you argue well, the wall comes down and you move on to the next level! YAY! If you fail to convince me, you stay right here!'' says Astro with that fake encouraging voice. There are ten walls, and each one stands on one of Astro's arguments about gamification.
 
-Somewhere close to midnight the chime rings one more time and Ester does not hear it. Her head has come to rest against her forearm, the cursor blinking uselessly in an empty answer field, and the room around her dissolves the way rooms do in sleep: quietly, without a single seam to mark where waking ends. She opens her eyes onto a stadium she has never been to, tiered seats rising into a sky the exact yellow of a Salesforce onboarding screen, and she knows, the way you sometimes know things in dreams without being told, that she is dreaming, and that this particular dream is not going to let her go until she has earned it.
+But does gamification really improve learning, or does it only make education more fun? This essay uses the dream of Ester to look at how researchers study that question in educational technology, what they have found, how they found it, and what it means for the people who have to use it. Reviews find positive effects on thinking, emotions and behavior \cite{rabah2018}. Still, the results point in different directions, and the way the research is done helps explain why. Most studies measure how students feel, but only a few measure what they actually learn, and almost none of them follow the students over a longer time. This essay will cover the background, a map of the research, the main methods and their pros and cons, the ethics, and a final say on this topic.
 
-Astro is waiting for her at the centre of the field. Not the small plush toy from the trade show booths, but life sized, a raccoon zipped inside its own furred hood, round black eyes catching no light at all. Its voice, when it speaks, is warm in the practiced way customer service is warm.
+\section{Background: How the Debate Works}
 
-Ahead of her, where the field should keep going, there is a wall instead: tall, smooth, built out of something that looks almost like frosted glass, the kind Ester has stared through on a hundred loading screens without ever being able to see what was on the other side. Astro gestures toward it and waits, patient in the way only something built to wait can be.
+Gamification means using elements from games in things that are not games \cite{dicheva2015}. The elements studied most are points, badges and leaderboards. The idea of gamification is older than the word. In 1954, Mood and Specht wrote that a game can be made exciting enough to teach even the most boring facts \cite{papp2017}. The word itself was first used in 2008, and it only became popular from the second half of 2010. After 2010 the field grew super fast. One review found 7 papers with the word in the title in 2011, 26 in 2012 and 79 in 2013 \cite{caponetto2014}.
 
-``Hey there Ester! It's me Astro! And welcome to the stadium! Now if you argue well, then the wall comes down and you move on to the next level! YAY!!! Fail to convince me, and you stay right here! Best of luck!''
+Gamification is portrayed as a technology field more than an educational field. In that review, most projects ran online in a learning management system, with leaderboards and badges. Researchers often use self-determination theory, which means that people stay motivated when all three needs are met, which are, feeling capable, feeling free to choose, and feeling connected to others \cite{ryandeci2000}. It is the most used theory in the field \cite{ofosuampong2020}. The sources in this essay come from education, psychology, medicine, ethics and computing, and many are conference papers \cite{rabah2018, harviainen2014, toda2018, biryukov2021}.
 
-Ester does not move yet. She is still staring up at the wall, still working out what argument she is even going to need, and for now that is where the dream leaves her: standing on the grass of a stadium built out of onboarding screens, one unbroken wall ahead of her, and an AI raccoon waiting patiently for her to begin.
+This debate between Ester and Astro follows a pattern that Toulmin's model describes well. An argument has a claim (what you say), grounds (your evidence), and a warrant (the link between the two). Supporters claim that gamification improves learning. Their grounds are that students report more motivation and engagement \cite{rahmi2025}. Their warrant is that more motivation leads to more learning. Critics usually agree with the grounds, but they do not agree with the warrant. Motivation is not the same as learning \cite{huang2013}, and rewards can wear down the motivation instead of helping it grow \cite{christopoulos2023}. The best papers also add a qualifier, which means they say that it depends on the situation and the person who is learning.
 
-\textit{The following levels are a working skeleton for the arguments Ester and Astro will go through, kept as short argument notes rather than finished narrative prose, still to be rewritten into the dream-sequence prose style of Section~2.}
+\section{Literature Survey: Mapping the Evidence}
 
-\section{Level 1: Motivation (the classic claim)}
+This essay uses 21 research papers and three non-scientific ones. Table~\ref{tab:methods} below, groups the research by method, because methods decide what a study can claim and what it cannot. The grouping also gives the essay its storyline, which is based on levels that Ester has to pass: from theory, to what the studies find, to how they find it, to what the data really shows.
 
-Astro speaks first, and does not waste time on build-up. ``Let's start with what the numbers already know,'' Astro says, and something behind its eyes dims the stadium lights slightly, the way a presenter dims a room for slides. ``Chapman and Rich asked a hundred and twenty-four students if a gamified course felt more motivating than a normal one. Sixty-seven point seven percent said yes, and it did not matter who they were \cite{chapman2018}. Seventy-one percent of mine said the same, in a thirteen-week course built the way I build things \cite{huang2013}. That is not an opinion, Ester. That is a majority.''
+\begin{table}[H]
+\centering
+\caption{Research sources by method.}
+\label{tab:methods}
+\begin{tabularx}{\textwidth}{@{} p{3.3cm} p{2.4cm} X @{}}
+\hline
+\textbf{Method} & \textbf{Sources} & \textbf{What it can show} \\
+\hline
+Theory and ethical analysis &
+  \cite{ryandeci2000, harviainen2014, christopoulos2023, deciryan2008, kim2016} &
+  Why people are motivated; who may be harmed \\[0.4em]
+Experiment with comparison group &
+  \cite{khoshnoodifar2023} &
+  Whether a change was caused \\[0.4em]
+Case study &
+  \cite{huang2013} &
+  How one course was run \\[0.4em]
+Field and classroom study (survey, interviews, design-based) &
+  \cite{papp2017, slattery2023, thorsteinsson2016, steinbeiss2017, kuutti2013} &
+  How and why people experience it \\[0.4em]
+Literature review &
+  \cite{rabah2018, dicheva2015, caponetto2014, ofosuampong2020, toda2018, biryukov2021, rahmi2025, mirzaiefeizabadi2022, baek2020} &
+  What the field has found, and how much \\
+\hline
+\end{tabularx}
+\end{table}
 
-Ester lets the silence stretch a moment longer than it needs to before she answers, the way you do when you want the person across from you to notice you are not rushing.
+This table reads row by row. Each row is one kind of evidence, and the last column says what those papers in that row can show. We can see reviews are the largest group, nine of the 21 sources, while only one source compares a gamified group with a control group \cite{khoshnoodifar2023}. And the field and classroom studies are small and local, which Ester and Astro will talk about later in this essay. The less scientific sources add context that the papers lack. A Los Angeles Times column describes scoreboards in Disneyland laundry rooms \cite{lopez2011}, a Fast Company article describes the same scoreboards but with more detail \cite{gabrielle2018}, and Salesforce describes its own platform \cite{salesforcetrailhead}. Now we go back to the dream!
 
-``The numbers are real,'' Ester says. ``I am not going to pretend otherwise. But a majority can be real and still be answering the wrong question.'' She counts the rest off on her fingers without looking at them. ``Your mechanics make people feel competent, fine, psychologists worked that one out twenty-five years before you did: a sense of mastery increases motivation \cite{ryandeci2000}. But competence is only a third of what they found. Autonomy. Relatedness. You built me a system that scores me, ranks me, and tells me when I have failed, and called the whole thing motivation. The researchers you are quoting already wrote the warning label for exactly this: lean too hard on rewards, and you risk eroding the very thing you were trying to build \cite{christopoulos2023}. What you are running is not motivation. It is novelty, and novelty wears off \cite{mirzaiefeizabadi2022}.''
+\section{What the Studies Say}
 
-Astro's ears tilt forward, unbothered, the particular calm of something that has heard this argument before and already has a slide ready for it. ``You are half right,'' Astro says. ``Novelty fades. That is why I do not need it to last. I do not need to give you intrinsic motivation, Ester. I just need you to pass the exam, and controlled motivation is enough for that.'' It is not wrong, exactly, even the psychologists Ester just cited admit as much, later, in a paper she has also read: it does not have to come from inside you to make you work \cite{deciryan2008}. Controlled motivation moves bodies. It fills out certifications. For a moment, standing there, Ester has to admit it even to herself: short term, right now, today, it is enough. It is, after all, exactly how she passed three modules this week.
+Ester stands in front of the first wall, which also seems to be of the same color as the next three. At the first four walls, Ester tests four claims that supporters make: gamification builds motivation, improves learning, works through competition, and makes failure safe.
 
-``Short term,'' Ester says slowly, testing the words, giving Astro the point before she takes it back, ``sure. You can make someone show up. You can make someone click next.'' She pauses. ``But show up to what?'' Her answer is ready now, and it is not a feeling, it is a number, one she half remembers from a taxonomy she has spent this whole dream reaching for. ``Khoshnoodifar ran the controlled version of your argument for real: forty-two students, gamified statistics content, every incentive you would approve of. The intervention group worked. They clicked, they played, they did everything your system is built to produce. And at the end of it, the learning gain against the control group was statistically nothing, P equals zero point five two two \cite{khoshnoodifar2023}. Compliance, at full strength, under lab conditions, produced effort and nothing else.'' She lets that sit before she finishes it. ``Even your own study says the same thing in plainer words: seventy-six percent of Huang and Soman's students said the system helped them learn, and the report concludes, in its own language, that what it actually changed was behaviour, not knowledge \cite{huang2013}. You can force the work. You cannot force the wanting. And behaviour without it is not competence, it is compliance wearing competence's badge, and compliance does not survive the moment the system turns off.''
+\subsection*{Wall One: Motivation}
 
-Astro opens its mouth to answer. Ester watches it happen, the small mechanical certainty of a mascot that has never once failed to have something warm and reassuring queued up for whatever a user says next. Nothing comes. Astro tries again, the plush jaw working around the start of a sentence that has nowhere to go, because there is no version of ``but you will still pass the exam'' that answers a P-value, and they both know it. The silence stretches a beat too long to be customer service anymore.
+``You think motivation is a number huh, Astro?'' Ester says. ``Reviews do find mostly positive effects on motivation \cite{rabah2018}. If we look at the Rotman report's 13 week course, 71\% of students said that leveling up made them finish their assignments \cite{huang2013}. The numbers are real, and I agree on that Astro. But Ryan and Deci found that rewards tied to how well you perform reliably reduce intrinsic motivation, which is the drive that pushes you forward, and so do deadlines and pressure from evaluations \cite{ryandeci2000}. A leaderboard and a certification deadline belong on that list.''
 
-The wall does not fall so much as stop existing, the way things do in dreams, there and then not, and the glass that was frosted a second ago is only cold air where it used to be. Astro inclines its head, not quite a bow, more the posture of something recalculating. Somewhere behind the place the wall used to stand, the stadium keeps going, further than Ester can see from here, and she understands without being told that this was only the first of however many walls still wait for her, each one built out of something she is going to have to argue down before she wakes up.
+Astro's smile freezes. ``I only need you to pass the exam. For that, motivation from outside is enough.'' People work hard when they choose to, and also when something outside pushes them \cite{deciryan2008}.
 
-\section{Level 2: Learning outcomes (does it actually make you better?)}
-\begin{itemize}
-  \item \textbf{Astro:} Gamified teaching produced significantly better mathematics results than lecture-based teaching \cite{gomez2017}.
-  \item \textbf{Ester:} Khoshnoodifar's controlled study found no significant difference in learning (7.21$\pm$3.5 versus 7.77$\pm$2.76, P=0.522) \cite{khoshnoodifar2023}; Huang and Soman themselves state that gamification changes behaviour, not knowledge \cite{huang2013}.
-\end{itemize}
+``It is enough to make people work, I do agree on that'' Ester says. ``But Deci and Ryan say the kind of motivation, which is given, matters more than the amount. And in one study, a gamified group and a normal e-learning group took the same statistics test. Their learning did not differ \cite{khoshnoodifar2023}. Your own report says gamification affects engagement first, and knowledge only indirectly.''
 
-\section{Level 3: Competition and leaderboards}
-\begin{itemize}
-  \item \textbf{Astro:} Competition drives engagement at scale: Duolingo has over 15 million users, and LinguaLeo saw +30\% activation \cite{biryukov2021}.
-  \item \textbf{Ester:} Leaderboards are the most frequently cited harmful element, and ``Loss of Performance'' is the most common negative effect \cite{toda2018}; excessive competition and cheating are central problems \cite{harviainen2014}.
-\end{itemize}
+Astro opens its mouth and closes it again, it has nothing more to say for this level. Ester has not shown that gamification never works. She has shown that Astro's warrant, that more motivation means more learning, does not follow Astro's own grounds. The wall comes apart.
 
-\section{Level 4: Cheating, false safety, and integrity}
-\begin{itemize}
-  \item \textbf{Astro:} Immediate feedback and safe environments make it safe to fail and practise (the design argument in Huang and Soman) \cite{huang2013}.
-  \item \textbf{Ester:} Gamification creates a false sense of consequence-free experimentation and weak evaluation, inviting cheating \cite{harviainen2014, mirzaiefeizabadi2022}.
-\end{itemize}
+\subsection*{Wall Two: Learning Outcomes}
 
-\section{Level 5: Manipulation and ethics}
-\begin{itemize}
-  \item \textbf{Astro:} Human Focused Design puts the person at the centre and is ethically superior to function-focused design. The source behind the Human Focused Design argument itself (Nistor and Iacob) is still unverified, so the argument is framed here via the Octalysis framework as summarised in Christopoulos and Mystakidis \cite{christopoulos2023}.
-  \item \textbf{Ester:} Four ethical concerns: exploitation, intrusion on autonomy, manipulation, and negative effects on character \cite{kim2016}. The points system at work pressures her, it does not motivate her.
-\end{itemize}
+``Let's look at the results then shall we?'' Astro says with a grin. ``Gamification improves quiz scores and course marks \cite{rabah2018}. In a Canadian study, students said they learned more \cite{papp2017}.''
 
-\section{Level 6: One size fits all (individual differences)}
-\begin{itemize}
-  \item \textbf{Astro:} Modern solutions with AI-driven adaptive personalisation solve the individualisation problem \cite{christopoulos2023}. This is Astro's strongest level, because it is itself an AI.
-  \item \textbf{Ester:} ``A one-size-fits-all approach may lead to disengagement among learners who do not find the gamified elements motivating'' \cite{christopoulos2023}; in Khoshnoodifar's study, 64\% of students rarely or never played the games, and the effect did not materialise \cite{khoshnoodifar2023}. Here Ester can use her own story as evidence: she learns her own way, and the mechanics do not reach her.
-\end{itemize}
+``The same review says gamification does not seem to improve the final exam,'' Ester says. ``It helps with small tasks like quizzes, but the exam is where students show what they know. And the Canadian study went in expecting students to say that it works.''
 
-\section{Level 7: The brain and neuroscience}
-\begin{itemize}
-  \item \textbf{Astro:} EEG, fMRI and fNIRS research links gamification to positive cognitive changes \cite{biryukov2021}.
-  \item \textbf{Ester:} The same literature warns of threats: ``Game is perceived as a break from studying, frivolity'' and ``Setting the goal to win the game, not the study''; negative results existed too \cite{biryukov2021}.
-\end{itemize}
+``The students who played the game in the statistics course felt better about how difficult statistics is,'' Astro says. ``Their score was 3.75, against 3.16 for the other group, on a scale from 1 to 7 \cite{khoshnoodifar2023}. Fear can stop students from learning.''
 
-\section{Level 8: The evidence base (can Astro even prove the claim?)}
-\begin{itemize}
-  \item \textbf{Astro:} The field is growing fast, with hundreds of studies since 2011 (Caponetto et al.: around 120 works between 2011--2014) \cite{caponetto2014}.
-  \item \textbf{Ester:} Dicheva et al. found only 34 empirical studies, mostly in computer science and higher education, with weak evaluation and a need for controlled studies \cite{dicheva2015}; Rabah et al. point to a possible publication bias toward positive results \cite{rabah2018}.
-\end{itemize}
+Ester stops. She knows that is true, and it is the best thing in that study. ``Yes. That part worked. But the certification asks if I can set up an org without breaking a client's data. You showed me feelings, not numbers Astro. Show me the answer sheet.'' Astro has none, Astro is frozen there trying to go through its Salesforce SOQL Database trying to find an answer to Ester's question. There is none, and the second wall crumbles down just like the first one.
 
-\section{Level 9: Cost, implementation, and workload}
-\begin{itemize}
-  \item \textbf{Astro:} Game elements are cheap and scalable, small changes yield large gains (the design framework in Huang and Soman) \cite{huang2013}.
-  \item \textbf{Ester:} Development costs, teacher workload, ICT skill gaps, and infrastructure problems \cite{mirzaiefeizabadi2022, thorsteinsson2016, slattery2023}.
-\end{itemize}
+\subsection*{Wall Three: Leaderboards}
 
-\section{Level 10 (final): Ester's own learning style (without sources)}
-\begin{itemize}
-  \item \textbf{Astro:} Has no literature to lean on here, it has to appeal to statistics and averages.
-  \item \textbf{Ester:} No sources, only experience. She has to argue from her own story: that she passed things her own way long before anyone gave her badges, and that motivation has to be tailored to the person, not the system. This is deliberately sourceless: the final round is about how research on the average does not reach the individual.
-\end{itemize}
+``NOW! Why don't we think about competition, Ester.'' Astro says. ``A language app has more than fifteen million users \cite{biryukov2021}, there is probably a reason for why so many use the app, and I think that is leaderboards.''
 
-\section{Level 11: Badges and reward symbols}
-\begin{itemize}
-  \item \textbf{Astro:} Badges and points are the most widespread mechanics in empirical research, and signal mastery (Dicheva et al. identified points, badges, and levels as central elements) \cite{dicheva2015}.
-  \item \textbf{Ester:} A badge without meaning is an empty symbol, and an overreliance on extrinsic rewards can ``inadvertently erode intrinsic motivation'' \cite{christopoulos2023}.
-\end{itemize}
+``That is an app, not a course people have to pass. That app has 15 million customers, we don't know how many of them are active users Astro'' Ester says, she also adds; ``Toda and his colleagues mapped the bad effects of gamification in education. The most common was worse performance, and the leaderboard was the element named most often \cite{toda2018}.''
 
-\section{Level 12: Feedback loops (the level Ester loses)}
-\begin{itemize}
-  \item \textbf{Astro:} Immediate feedback is the component that correlated most strongly with learning (r=0.583), ahead of concentration and challenge \cite{khoshnoodifar2023}.
-  \item \textbf{Ester:} Has little to counter with here. Dramaturgically, this can be a level where she has to admit Astro is partly right, unless she distinguishes between informative feedback and points as judgment. Narratively, it adds credibility that she does not win everything.
-\end{itemize}
+``Most of those studies had mixed results,'' Astro says. ``And in the Rotman course the leaderboard showed only the top fifteen, so weaker students did not feel embarrassed \cite{huang2013}.''
 
-\section{Level 13: Storytelling, roles, and edutainment}
-\begin{itemize}
-  \item \textbf{Astro:} Narrative and role give meaning to the effort, one of the aesthetics dimensions in the MDA framework \cite{christopoulos2023}; game worlds like Minecraft turn learning into a meaningful project \cite{steinbeiss2017}.
-  \item \textbf{Ester:} The question ``real benefits or edutainment?'' is the very title of Rabah et al. \cite{rabah2018}, and Biryukov et al. warn that ``Game is perceived as a break from studying, frivolity'' \cite{biryukov2021}.
-\end{itemize}
+``They hid the bottom to protect the users who didn't perform so well,'' Ester says. ``That admits the problem. Even there, only a third said the leaderboard and achievements motivated them. A leaderboard does not motivate a class, it sorts a class.'' Ester says. Astro is standing there, agreeing with Ester on some points. Before Astro can even blurt out a word, the wall behind it crumbles yet again to reveal the fourth wall.
 
-\section{Level 14: Cooperation or competition}
-\begin{itemize}
-  \item \textbf{Astro:} Gamified environments build collaboration skills, the most strongly reported benefit in Slattery et al., and creativity and collaboration in Thorsteinsson and Niculescu \cite{slattery2023, thorsteinsson2016}.
-  \item \textbf{Ester:} Competitive mechanics pit students against each other and undermine the very collaboration they claim to build: leaderboards are the most harmful element \cite{toda2018}, and excessive competition is a central problem \cite{harviainen2014}.
-\end{itemize}
+\subsection*{Wall Four: False Safety}
 
-\section{Level 15: The system owner's role (the teacher, the consultant, you)}
-\begin{itemize}
-  \item \textbf{Astro:} The teacher's role is decisive for success, the central theme in Baek et al. \cite{baek2020}.
-  \item \textbf{Ester:} The burden lands on the human: teacher workload and ICT skill gaps \cite{thorsteinsson2016}, and a study that required an adjustment period and manual follow-up \cite{steinbeiss2017}.
-\end{itemize}
+``Well, in a game, failure is free,'' Astro says with a smug face. ``Researchers call it freedom to fail. Students can redo and resubmit work without a penalty \cite{rabah2018}.''
 
-\section{Level 16: How is mastery actually measured?}
-\begin{itemize}
-  \item \textbf{Astro:} The results are documented: 67.7\% reported increased motivation \cite{chapman2018}.
-  \item \textbf{Ester:} The measurements are shaky: self-reporting in Chapman and Rich \cite{chapman2018}, a researcher-administered test in Khoshnoodifar \cite{khoshnoodifar2023}, and ``assessment difficulty'' identified as a drawback in Mirzaie et al. \cite{mirzaiefeizabadi2022}.
-\end{itemize}
+It is the best argument so far, and it worries Ester, because deep down, she agrees to an extent with Astro's argument. ``Failing is how people learn,'' Ester says, she further adds, ``Harviainen says the players who fail the most may learn the most \cite{harviainen2014}. But he adds that this does not fit with cheating or with grading based on performance. Your system gives me a score for failing.''
 
-\section{Level 17: Gamification in the workplace (Ester's home turf)}
-\begin{itemize}
-  \item \textbf{Astro:} Gamification is designed to increase engagement and productivity in professional contexts (the design logic in Huang and Soman; the Human Focused Design tradition) \cite{huang2013}.
-  \item \textbf{Ester:} Kim and Werbach address exploitation specifically in workplace contexts, and a system that steers your motivation owns part of your autonomy \cite{kim2016}. Here Ester ties the debate to her own pressure from work over the Salesforce certification.
-\end{itemize}
+``Then show me one study where freedom to fail hurts students,'' Astro says.
 
-\section{Level 18: Definitional chaos (the philosophical level)}
-\begin{itemize}
-  \item \textbf{Astro:} Gamification has an established definition and classification (the Deterding tradition, operationalised in Dicheva et al.) \cite{dicheva2015}.
-  \item \textbf{Ester:} If the field cannot agree on what it studies, it cannot prove what works: Caponetto et al. documented conceptual confusion between gamification, game-based learning, and serious games \cite{caponetto2014}, and Dicheva et al. show substantial heterogeneity in what is actually tested \cite{dicheva2015}.
-\end{itemize}
+``No,'' Ester says, she further adds, ``The mapping study found that no one has tested freedom to fail in a controlled study \cite{dicheva2015}. So, neither side can prove they are right. That means the person who carries the risk should at least be the one who gets to choose.'' The wall shakes before Ester finishes. Her argument is smaller than before. She cannot prove that freedom to fail does any harm, but Astro cannot prove that it is safe either, and in Ester's experience, the Salesforce system never lets her choose. That is just enough evidence for the wall to crack slowly. The wall falls, but only just.
 
-\section{Level 19: Long-term effect and real competence}
-\begin{itemize}
-  \item \textbf{Astro:} Game habits build lasting learning habits at scale: Duolingo has over 15 million users \cite{biryukov2021}.
-  \item \textbf{Ester:} ``Superficial information retention'' is an identified drawback, the novelty effect wears off \cite{mirzaiefeizabadi2022}, and no study in the taxonomy follows up with participants over time (Caponetto et al. already called the conclusions preliminary back in 2014) \cite{caponetto2014}.
-\end{itemize}
+\section{Research Methods}
 
-\section{Level 20 (without a source): Streaks, loss aversion, and anxiety}
-\begin{itemize}
-  \item \textbf{Astro:} Streaks and the fear of losing progress keep habits alive; this is standard in the products it represents.
-  \item \textbf{Ester:} No source in the taxonomy covers loss anxiety or the pressure it creates. She has to argue from her own experience of the certification deadline. This is a real gap in the literature, and one that could become the paper's most personal level.
-\end{itemize}
+Before the next wall, we need to step out of the dream and look at how the research is actually done. There are four kinds of methods that dominate the research. Each asks a different question, and each has a typical weakness. Down below you will understand the upsides and downsides to them.
 
-\nocite{*}
+\subsection*{Experiments}
+
+An experiment tries to find out what causes what, and it is the only quantitative method of the four. Usually one group gets the new method and the other group gets the normal one, then the researchers check if one group did better and if the gap is too big to just be luck. That is the strength of it, an experiment can back up a claim about cause. Khoshnoodifar and colleagues gave 64 health students a 2 week online lesson on hypothesis testing in statistics, either as normal e-learning or as a game with levels and points \cite{khoshnoodifar2023}. They compared the groups with a t-test, which is a test that checks if the gap between the average scores of two groups is too big to just be luck. But the weaknesses can be found in the same paper. The students were not put into groups at random, and the lesson only lasted for 2 weeks. And unfortunately because of COVID-19, nobody could control how long the students actually used it.
+
+\subsection*{Case studies}
+
+A case study usually looks at one real course up close. It is a qualitative method, just like most of the field studies further down. Huang and Soman describe a 13 week programming course with 22 assignments, automatic grading and a leaderboard that only showed the top fifteen best performers \cite{huang2013}. The strength of this method is in the details, because another teacher could actually copy the whole design. The weakness is the evidence behind it, because the case is built on one interview with the teacher and his own papers, and the other cases in the report use numbers from the companies themselves and from news articles, which is not very strong evidence for a case study.
+
+\subsection*{Classroom and field studies}
+
+Field studies ask how and why people experience gamification. They use surveys, focus groups, interviews and watching the class, and they often mix them together. That is why field studies are mostly qualitative, but many of them are a mix of both, since a survey with a scale also gives numbers. Papp used a case study, a survey where students rated statements from 1 to 5, focus groups and her own observations of the class \cite{papp2017}. Since she was also the teacher, this is called participant observation. Thorsteinsson and Niculescu interviewed six teachers and built their ideas from what the teachers told them, which is a method called grounded theory \cite{thorsteinsson2016}. Steinbeiss used design based research, which is where you test a design in real classrooms, change it and then test it again \cite{steinbeiss2017}. He ran six sessions with 16 students. The strength is that these studies show what people really experience. The weakness is that they are small, and the researchers often study their own teaching. Slattery and colleagues used the students who were easiest to reach, and they only asked questions after the project was done, so they cannot show if the students got any better \cite{slattery2023}.
+
+\subsection*{Reviews}
+
+Reviews study what other researchers have found, not gamification itself. A review is not really qualitative or quantitative on its own, but it is more of a mix of both, depending on how the results are put together. Dicheva and colleagues searched seven databases and kept 34 papers that tested gamification in practice \cite{dicheva2015}. Rahmi and colleagues followed PRISMA-ScR, which is a fixed checklist for how to do a review, and they kept 25 papers \cite{rahmi2025}. Rabah and colleagues reviewed 10 of 54 other reviews, so theirs is a review of reviews \cite{rabah2018}. Ofosu-Ampong started with 315 papers and ended up with only 32 \cite{ofosuampong2020}. Baek and colleagues went from 5,713 search hits down to 1,934, and then to only 28 articles \cite{baek2020}. The strength of a review is that it covers a lot of ground, but the weakness is that it is only as good as the studies inside it, and sometimes reviews do not even explain how they were done. For example Mirzaie and colleagues do not say how many studies they included \cite{mirzaiefeizabadi2022}. Biryukov and colleagues call their work a meta analysis, which means combining the numbers from many studies, but they have named no databases and given no numbers of studies at all \cite{biryukov2021}.
+
+If we look at all of this together, we can see that the methods mostly lean one way. About 70\% of gamification research uses surveys and experiments, and very few studies use interviews or observation. And nobody has yet tested what happens over a long time \cite{christopoulos2023}.
+
+\section{The Dream Goes On}
+
+\subsection*{Wall Five: The Methods}
+
+The fifth wall looks like it is made of bricks, which might indicate that the levels from now on get even harder. ``You have shown me your methods,'' Astro says with pride, knowing this will be difficult for Ester to defend. ``Experiments, cases, classrooms, reviews. Different methods answer different questions. That is a strength, Ester!''
+
+``It would be, if they were balanced,'' Ester says. ``Surveys and experiments make up about 70\% of the research, and qualitative studies are very few \cite{ofosuampong2020}. And look at how many hits are left. One review started with 5,713 and kept 28 \cite{baek2020}.''
+
+``28 is still evidence,'' Astro says.
+
+``It is Astro, I agree with you, but it is also less than you advertise. This wall was built on the idea that there is a lot of research,'' Ester says, hoping that this is enough to make the wall of bricks fall down. Both Ester and Astro look at the wall, at first it does not seem as if what Ester said was enough, but after a minute, the bricks start to fall from top to bottom.
+
+\subsection*{Wall Six: One Size Fits All}
+
+``Yeah yeah, everything you have fought so far was old gamification,'' Astro says. ``Modern systems adapt to the learner \cite{christopoulos2023}.''
+
+``Then did you adapt to me?'' Ester asks with a breaking voice, thinking about all the nights she struggled. ``Or did you rank me with everyone else? One size fits all can lead to disengagement. Developers should think about what users prefer, not just push badges and points on everyone, because the same method does not work for everyone \cite{ofosuampong2020}. And choice and self direction actually strengthen intrinsic motivation \cite{ryandeci2000}.''
+
+``Then the answer is better gamification, not less,'' Astro says, thinking it has finally gotten Ester. ``Even the statistics students, where 64\% rarely played games, felt better about how hard it was \cite{khoshnoodifar2023}.''
+
+``Yes I noticed that,'' Ester says. ``But that does not fit my story. I cannot say that gamification fails people who do not play games, but I can say that my platform did not adapt to me. It answered my clicks with more pressure. It never changed its ways for me when I struggled.'' The wall collapses, but Ester can feel that this wall only fell because of the grounds of her own personal experience, not on the grounds from the research, which leads to a bigger question, who is gamification really made for?
+
+\section{Ethics: Who Is Gamification For?}
+
+The ethical questions can be split into three groups.
+
+Professional ethics is about the people who design and use a gamified system. For example Kim and Werbach ask if the system takes unfair advantage of people, if it takes away their choice, harms them, or changes who they are \cite{kim2016}. In the Disneyland hotel laundry rooms, there were screens that ranked the workers by name, and the colors showed if the workers kept up with management's goals (green), if they were slowing down (yellow) or if they were behind (red) \cite{gabrielle2018}. One worker called it the ``electronic whip'' \cite{lopez2011}.
+
+Research ethics is about the people who study the field. Let's take the Irish Minecraft study, which was paid for by Microsoft, who owns Minecraft, but the authors say Microsoft took no part in the data \cite{slattery2023}. Being open about who paid for the study helps the readers judge it, but it does not change the fact that the company that paid for the research could make big gains from a positive result.
+
+Public impact is about who gets left out. Not everyone has the same access to technology, which could make the gaps in education bigger \cite{christopoulos2023}.
+
+There are two main points of view on ethics here. One side says gamification is just a tool, which means that it is not bad on its own, and it does not have to trick, harm or change people. The other side says the techniques work on our feelings so strongly that they push away careful thinking, which means that they make people react before they think.
+
+If we take Astro's argument apart with Toulmin, the claim is that the platform is ethical. The grounds are that Ester accepted the job, and the warrant is that because she agreed, the design is fair. Kim and Werbach attack the warrant, because workers may not know what options they have, and because the techniques skip past careful thinking, which can lead to agreeing not being a real consent. This does not prove that gamification is wrong, but it rather shows that this warrant cannot hold up the claim.
+
+\section{The Last Walls}
+
+\subsection*{Wall Seven: Ethics}
+
+``I will make this one extra though Ester! My design starts with the learner's problems \cite{huang2013},'' Astro says, with the flat voice of a terms of service chatbot. ``And you agreed when you took the job Ester.''
+
+``Yes Astro, I accepted a role,'' Ester says. ``But I never agreed to be ranked on a leaderboard that my company made to push us to work harder. Kim and Werbach say that hiding the goals of a system is manipulation \cite{kim2016}. At Disneyland, a scoreboard became an electronic whip \cite{lopez2011},'' Ester says while thinking about the humiliation she felt by the leaderboard.
+
+``You can read the last page too,'' Astro says. ``Gamification is not bad on its own, and it does not have to trick or harm anyone.''
+
+Ester stands still. Astro has read the same paper, and Astro is right. ``But Kim and Werbach also say that the worries about gamification cannot just be ignored,'' she says, more quietly. ``Which means every system has to be looked at on its own. So the question is not if all gamification is unethical, but if this one told me what it was doing to me. I do not know if it hid anything, but I know that nobody told me. Yes that is a smaller claim than the one I started with, but it is the one I can actually defend.'' Astro looks frustrated because Astro thought it finally won over Ester but this wall also crumbles down slowly. Ester does not feel that she has won. She feels corrected and that she barely escaped.
+
+\subsection*{Wall Eight: The Evidence}
+
+``Let's look at something interesting! Brain scans of students playing games show that gamification affects how they think and learn \cite{biryukov2021},'' Astro says with a big smile, knowing it has strong grounds. ``And there are hundreds of papers written about exactly that''
+
+``Yeah, I read that paper,'' Ester says, not fully won over by Astro's grounds. ``They did not scan any brains themselves, they only pointed to other people's work. And when researchers remove the papers that do not fit, there is not much left. One review started with 315 papers and ended up with only 32 \cite{ofosuampong2020}, and another went from 1,647 searches down to 34, where only two were about students below university \cite{dicheva2015}. A review of reviews even says that studies with good results might get published more often than studies with bad results, but that is not proven \cite{rabah2018}.'' Ester finally feels she has strong grounds too, after feeling like she barely survived through the last walls.
+
+``The mapping study says gamification can work if it is designed well,'' Astro says with a dominant voice trying to scare Ester a little bit. ``And experiments found that gamification goes together with more motivation from inside, which is the opposite of what you said at the first wall.''
+
+Ester goes quiet. ``Yes, it says that. But the same page says most critical studies found the opposite, and that nobody really knows how gamification affects motivation. So I cannot say that rewards kill motivation, like I did at the first wall. The honest answer is that the research points both ways.''
+
+``Then the evidence is on my side as much as yours.''
+
+``Then it does not prove anything for any of us,'' Ester says. Astro's claim was that the research clearly shows that gamification works, but Ester has shown that it points both ways, and that is enough to win the argument, because this wall was built upon Astro's claim. The wall crumbles down slowly, much slower than it has up until now.
+
+\subsection*{Wall Nine: The People Behind the System}
+
+``Real people benefit Ester!'' Astro says while trying to use humanity as strong proof to make Ester feel powerless. ``In an Irish project, between 87.5\% and 96.3\% of the students said that Minecraft Education let them work with others \cite{slattery2023}. A review found that students stay motivated and keep going, because it was more fun and they could work with their friends \cite{baek2020}.''
+
+``Yeah, I believe them,'' Ester says. ``The joy was real. But teachers saw the computer work as extra work, on top of their normal studies, and they did not have time to prepare lessons \cite{thorsteinsson2016}. Students said the laptops were old. And that project was paid for by Microsoft, which owns Minecraft. And the same review says that it is too early to claim that Minecraft actually works for learning at school.''
+
+``A teacher said students have to think it is fun, or what is the point,'' Astro says. ``Would you take the fun away?''
+
+Ester thinks of a classroom where children are happy and have fun with each other while actually learning. ``No, I would not take the fun away,'' Ester says. ``But we also have to look at what it costs. The kids really have fun, but the teachers get a lot of extra work, and none of the studies actually measure that.'' Ester is not proving that Astro is wrong, rather she is asking for the whole picture, both the fun and the cost. The wall falls slowly, as if it does not want to.
+
+\subsection*{Wall Ten: The Final Wall}
+
+The last wall is the biggest and the most soul shaking one. It seems as if nothing can ever bring it down. The sheer size of the wall reminds Ester of the mountains in the Himalayas.
+
+``Last one Ester, you did good, but this is where your winning streak comes to an end,'' Astro says, with a slight hint of respect for Ester, who has come further than anyone else before her. ``Averages are real,'' Astro says. ``Most of the reviews find positive effects on motivation \cite{rabah2018}. You might just be an outlier Ester.''
+
+For the first time, Ester does not have the next sentence ready. ``Maybe you are right, Astro. I am only one person, and nine walls have taught me that one person is not much proof. You were right that pressure from outside can make people work. You were right that the statistics group felt better. You were right that the leaderboard could be fixed, and that the ethics researchers did not say gamification is wrong. And you were right that the research points both ways. I walked in here sure of myself, but I am not that sure anymore. I feel more neutral,'' Ester says with a slightly defeated look. Is this really the end for Ester, after a grueling battle through 9 walls, is the 10th wall too strong?
+
+``Then what is left of the wall?'' Astro asks, looking annoyed by the fact that Ester is not giving up when there is clearly nothing more to say.
+
+``There is one thing, Astro. You say that because most people like it, the rest can just be pushed into it. But your sources do not say that. When people get to choose for themselves, they become more motivated \cite{ryandeci2000}. And gamification is not bad on its own, but the worries about it cannot just be ignored \cite{kim2016}. If we put that together, we get a smaller sentence. Gamification may work for many people, some of the time, when it is built around their own choice.''
+
+``Y-you are right\ldots'' Astro says while being in shock. It did not expect Ester to win this one, to win all ten walls. Ester is now the first one to have ever won against Astro fair and square.
+
+The wall falls slowly, the titan wall that once looked unbreakable, now crumbles in front of her eyes. With the wall falling down, Ester's eyes start to shut down as well. Her dream is coming to an end, but before she closes Astro says, ``You did well Ester, you bested me at what I am best at.'' Astro realizes where it came up short, and learns from it. Will the next Trailhead complainer have as good of a fate as Ester did?
+
+\section{Waking Up and Conclusion}
+
+Ester opens her eyes at her desk, looking shocked by what had just happened in her dream. Nothing about her job has changed. She goes and makes coffee, opens the Trailhead because she wants to, and finishes the first module. She feels a flicker of pleasure she did not expect, and she is annoyed at herself for it. She no longer thinks that the Trailhead platform was right or wrong. She thinks it was built for a student who is not her. Next week she will ask her manager for two small things. Let people choose whether the leaderboard is on, and choose another way of learning instead of the Trailhead. Maybe videos, maybe quizzes, maybe just doing work in the Salesforce platform until she feels comfortable taking the exam.
+
+Researchers have studied gamification in education with experiments, case studies, classroom studies and reviews. The studies show that it can make students more motivated and engaged \cite{rahmi2025}, but that it does depend on the situation and the person \cite{rabah2018}. Nobody has proven that it helps on final exams, and some studies even found that it can do harm, especially when leaderboards are used \cite{toda2018}. The research methods help explain why the results point in different directions and help the conversation between Ester and Astro make more sense. Unfortunately there are very few studies that compare a gamified group with a normal group, most studies are small, and good results might get published more often than bad ones. The ethical question is not if gamification is wrong, but if the system is honest about what it does and the effects it may have on the users \cite{kim2016}. This essay also has its limits, because it only looks at other research and does not test anything itself, and it leans a lot on reviews to describe the field. In the end, the essay lands in the middle like Ester did. Gamification may work for some people, for some it may not work, and it works best when people get to choose for themselves. But we do not know the numbers for each side.
+
+\section*{Declaration of AI Use}
+
+I have used AI to help me with references, especially AnaraAI was used to keeping control of them. Further I have used Notebook LM to help me with reading through the sources and finding what is important for my essay. Close to the due date, I used Claude to grade me on the essay and help me improve it with the guidelines given on the ACIT4100 Canvas page. AI was also used to help me understand concepts of research, upsides and downsides to them, and help me understand the lecture slides which were a big help in writing this essay. Claude was also used to have brainstorming sessions about the topics to get deeper understanding.
+
 \bibliographystyle{ieeetr}
 \bibliography{references}
 
